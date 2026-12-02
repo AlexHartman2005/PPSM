@@ -65,7 +65,9 @@ To be able to use the program you will need to install both nmap and python on y
 
 # How to Use
 
-1. Users will enter the IP address when prompted
-2. The program will show  all the services connected to that IP address and will ouput a csv table that the user will be able to look at
-3. Users will also be able to add network services directly if it was not captured by the scan or for planned systems
+1. Run main.py in terminal/command prompt with 'python3 main.py' for mac/linux or 'py main.py' for command prompt
+2. Enter the IP address when prompted
+3. The program will run, if the user wanted to know the progress hit 'return' or 'enter' key
+4. The program will make a csv file for the user can open, the csv shows all the services connected to that IP address
+5. Users will also be able to add network services directly if it was not captured by the scan or for planned systems
 
